@@ -677,6 +677,7 @@ padding: 30px 30px;}
     color: white;
     margin-left: auto;
     line-height: 40px;}
+.team-icon-9 a {text-decoration: none;}
 .team-item-sec9::after{
     position: absolute;
     content: "";
@@ -808,14 +809,14 @@ padding: 30px 30px;}
     } 
 .last-icon a i {
     font-size: 30px;
-    background-color:rgb(140, 110, 86)  ;
+    background-color:rgb(128, 101, 81)  ;
     width: 55px;
     height: 55px;
     border-radius: 50%;
     line-height: 55px;
     color:white;}
 .last-icon a i:hover {
-    background-color: rgb(104, 71, 48) ;
+    background-color: rgb(92, 73, 59) ;
     transition: 0.4s;}
 .last-p{
     color:rgb(100, 92, 88)  ;
